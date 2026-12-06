@@ -20,6 +20,6 @@ Développeur open-source et militant environnemental & citoyen au Québec. J'uti
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 ![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square&logo=home-assistant&logoColor=white)
 
-### 📊 Mon année 2026 en code
+### Mon année 2026 en code
 
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Bwillou1&theme=0)](https://git-wrapped.com/profiles/Bwillou1)
